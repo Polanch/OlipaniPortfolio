@@ -386,7 +386,6 @@ body.dark-mode .top-nav {
     height: 80%;
     object-fit: cover;
     border-radius: 10px;
-    border: 2px solid black;
 }
 
 .pfp-holder:nth-child(1){
@@ -1018,6 +1017,249 @@ body.dark-mode .s3-box a:hover{
     border-radius: 15px;
     color: #666;
     border: 1px solid #e0e0e0;
+}
+
+/*Blog Sections*/
+/* Night mode improvements for blogs */
+body.dark-mode .blog-item {
+    border-color: #333;
+}
+body.dark-mode .blog-content {
+    color: #e0e0e0;
+}
+body.dark-mode .blog-title {
+    color: #fff;
+}
+body.dark-mode .blog-synopsis {
+    color: #ccc;
+}
+body.dark-mode .blog-meta {
+    color: #bbb;
+}
+body.dark-mode .blog-category {
+    color: #7abaff;
+}
+body.dark-mode .blog-date {
+    color: #888;
+}
+body.dark-mode .blog-image {
+    background: #222;
+    border-color: #333;
+}
+/* Blogs Page Header */
+.blogs-header-row, .contact-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'SN Pro', sans-serif;
+}
+.blogs-header-row h1, .contact-header-row h1 {
+    margin: 0;
+    font-size: 1.6rem;
+}
+.back-home-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: #4a90e2;
+    font-weight: 500;
+    transition: filter 0.2s, color 0.2s;
+}
+.back-home-link:hover {
+    filter: brightness(0.7);
+}
+.back-arrow {
+    width: 10px;
+    height: 10px;
+    object-fit: contain;
+    filter: brightness(0.7);
+    transform: rotate(180deg);
+    margin-right: 2px;
+}
+
+.blog-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.blog-item {
+    display: flex;
+    align-items: flex-start;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    gap: 1.5rem;
+}
+
+.blog-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.blog-image {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #f5f5f5;
+    flex-shrink: 0;
+    border: 1px solid #e0e0e0;
+}
+
+.blog-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.blog-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+
+.blog-title {
+    font-size: 1.3rem;
+    font-family: 'SN Pro', sans-serif;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 0.5rem;
+}
+
+/*Contact section*/
+/* Minimalist Contact Form */
+.contact-form {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 0 auto;
+    margin-top: 1rem;
+}
+.contact-form input[type="text"],
+.contact-form input[type="email"] {
+    flex: 1;
+    padding: 0.9rem 1.2rem;
+    border: 1px solid #e3e6ea;
+    border-radius: 6px;
+    font-size: 1.05rem;
+}
+.contact-form textarea {
+    padding: 1.1rem 1.2rem;
+    border: 1px solid #e3e6ea;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    resize: vertical;
+}
+.contact-form .contact-form-row {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+}
+.contact-form button[type="submit"] {
+    padding: 0.9rem 0;
+    font-size: 1.1rem;
+    background: #111926;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    transition: background 0.2s;
+    width: 100%;
+    cursor: pointer;
+}
+.contact-form button[type="submit"]:hover {
+    background: #222f3e;
+}
+.contact-form .privacy-note {
+    font-size: 0.97rem;
+    color: #7a7a7a;
+    text-align: left;
+    margin-top: -0.5rem;
+}
+.contact-form .privacy-note a {
+    color: #111926;
+    text-decoration: underline;
+    font-weight: 500;
+}
+.contact-form .send-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    filter: brightness(2);
+}
+
+@media (max-width: 700px) {
+    .contact-form {
+        max-width: 98vw;
+    }
+    .contact-form .contact-form-row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .blog-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .blog-image {
+        width: 100%;
+        height: 160px;
+        margin-bottom: 1rem;
+    }
+}
+
+.blog-synopsis {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 0.7rem;
+    font-family: 'SN Pro', sans-serif;
+}
+
+.blog-meta {
+    font-size: 0.9rem;
+    color: #999;
+    font-family: 'SN Pro', sans-serif;
+}
+
+.blog-category {
+    font-weight: 500;
+    color: #4a90e2;
+}
+
+.blog-date {
+    color: #aaa;
+}
+
+body.dark-mode .blog-title {
+    color: #fff;
+}
+body.dark-mode .blog-synopsis {
+    color: #ccc;
+}
+body.dark-mode .blog-meta {
+    color: #bbb;
+}
+body.dark-mode .blog-category {
+    color: #7abaff;
+}
+body.dark-mode .blog-date {
+    color: #888;
 }
 
 /*chat bot*/

@@ -5,7 +5,7 @@
         <div class="sub-container-1">
             <div class="s1-box">
                 <div class="intro">
-                    <h1>hi polanch here</h1>
+                    <h1>hi polanch here.</h1>
                     <img src="/images/happy.gif" id="chibi" loading="lazy">
                 </div>
                 <p>24yo Web Developer from Philippines 

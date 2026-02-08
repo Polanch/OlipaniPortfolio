@@ -106,19 +106,20 @@
                     <div class="description-box">
                         <div class="description-content" id="description-content">
                             <span class="message">
-                                <p>This is my unfiltered and casual self introduction😇</br>💼 If you want my professional summary, proceed to my portfolio.</p>
+                                <p>If you want my professional summary, proceed to my portfolio💼.</br></br>This is my unfiltered and casual self introduction😇 Yahallo!~</p>
                             </span>
                             <span class="message">
                                 <p>I like to chat and I am very noisy when happy🤭 My laugh is way too loud 😂 but I swear I am just genuinely glad to have people to talk to🥀</p>
                             </span>
                             <span class="message">
-                                <p>I am someone you could call a disguised normie but actually a huge geek🤓. I like playing games, watching anime, reading manga and I hate it when my friends pull me out of that comfort zone. I rarely drink cause honestly I don't like the taste, I prefer coke over it anytime.</p>
+                                <p>I am a geek🤓 HAHA..ha... I like playing games, watching anime, reading manga and I hate it when my friends pull me out of that comfort zone.</p>
                             </span>
                             <span class="message hidden-message">
-                                <p>I like coding 💻, drawing in digital arts and secretly making content on YouTube that nobody probably watches. Like any programmer, I am a coffee☕  person and a night owl. 😅 </br></br>Love life? Nah I can't even afford my needs and wants, let alone someone else's.</p>
+                                <p>I like coding 💻, drawing in digital arts and secretly making content on YouTube that nobody probably watches. Like any programmer, I am a coffee person ☕ and a night owl. </br></br>Love life? Nah I can't even afford my needs and wants, let alone someone else's.</p>
                             </span>
                             <span class="message hidden-message">
                                 <p>But hey, if you want to know more about me, just reach me out through my social media accounts or check my portfolio. 🙏 </br></br>Thank you for dropping by!</p>
+                                <p>P.S. Sorry for that ad on the main screen HAHA!</p>
                             </span>
                         </div>
                         <button class="read-more-btn" id="read-more-btn">Show more</button>
@@ -187,101 +188,132 @@
                 </div>
                 <div class="blog-cards-container">
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 1">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>My First Blog Post</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 2">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail2.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Web Development Tips</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 3">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail3.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Learning JavaScript</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 4">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail2.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Full Stack Development</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 5">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Laravel Best Practices</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 5">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Laravel Best Practices</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 5">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Laravel Best Practices</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 5">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Laravel Best Practices</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
                     <div class="blog-card">
-                        <div class="blog-thumbnail">
-                            <img src="/images/placeholder.png" alt="Blog 5">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
                         </div>
-                        <div class="blog-info">
-                            <div class="blog-header">
-                                <img src="/images/pfp3.jpg" alt="Author" class="blog-author-pfp">
-                                <h4>Laravel Best Practices</h4>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-card-image">
+                            <img src="/images/thumbnail.jpg" class="blog-card-thumbnail" alt="Blog Thumbnail">
+                        </div>
+                        <div class="blog-card-bottom">
+                            <div class="blog-info">
+                                <div class="blog-card-title">My First Blog Post</div>
+                                <div class="blog-card-name">John Lloyd F. Olipani</div>
+                                <div class="blog-card-meta">0 views • 1 day ago</div>
+                                <div class="blog-card-status"><span class="stat-blog">New</span></div>
                             </div>
                         </div>
                     </div>
