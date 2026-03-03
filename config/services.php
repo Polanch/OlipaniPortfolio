@@ -35,4 +35,11 @@ return [
         ],
     ],
 
+    'openai' => [
+        'api_key' => env('OPENAI_API_KEY'),
+        'base_url' => env('OPENAI_BASE_URL', 'https://api.openai.com/v1'),
+        'model' => env('OPENAI_MODEL', 'gpt-4o-mini'),
+        'system_prompt' => env('OPENAI_SYSTEM_PROMPT', 'You are PolanchBot for John Lloyd Olipani\'s portfolio website. Be concise, friendly, and only answer about his profile, skills, projects, work experience, education, contact, and resume.'),
+    ],
+
 ];

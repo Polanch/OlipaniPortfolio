@@ -1610,7 +1610,6 @@ body.dark-mode .footer a:hover{
 }
 .chatbot-header {
     padding: 16px 20px;
-    border-bottom: 1px solid #eee;
     font-weight: 600;
     font-size: 1.1rem;
     display: flex;
@@ -1619,20 +1618,61 @@ body.dark-mode .footer a:hover{
     background: #fff;
     cursor: pointer;
 }
+.chatbot-widget.active .chatbot-header {
+    border-bottom: 1px solid #eee;
+}
 .chatbot-toggle-btn {
     display: none;
 }
 .chatbot-body {
     flex: 1;
+    min-height: 0;
     background: #fafafa;
-    display: flex;
+    display: none;
     flex-direction: column;
+    overflow: hidden;
+}
+.chatbot-widget.active .chatbot-body {
+    display: flex;
 }
 .chatbot-messages {
     flex: 1;
+    min-height: 0;
     padding: 16px;
     overflow-y: auto;
+    overflow-x: hidden;
     background: #fafafa;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.chatbot-message {
+    max-width: 85%;
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    word-break: break-word;
+}
+.chatbot-message.bot {
+    background: #fff;
+    border: 1px solid #ececec;
+    color: #333;
+    align-self: flex-start;
+}
+.chatbot-message.bot.chatbot-loading {
+    font-style: italic;
+    color: #999;
+    animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+.chatbot-message.user {
+    background: #222;
+    color: #fff;
+    align-self: flex-end;
 }
 .chatbot-input-row {
     padding: 12px 16px;

@@ -5,6 +5,7 @@ use App\Http\Controllers\PortfolioStatController;
 use App\Http\Controllers\CommentController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\ChatbotController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -21,6 +22,8 @@ Route::get('/blogs', function () {
 Route::get('/projects', function () {
     return view('projects');
 });
+
+Route::post('/api/chatbot/message', [ChatbotController::class, 'message']);
 
 // Portfolio Stats Routes
 Route::post('/api/portfolio-views/increment', [PortfolioStatController::class, 'incrementView']);

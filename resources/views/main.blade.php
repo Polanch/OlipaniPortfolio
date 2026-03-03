@@ -59,6 +59,22 @@
                         <div class="timeline">
                             <div class="timeline-item">
                                 <div class="timeline-logo">
+                                    <img src="/images/tesda-logo.png" alt="EI Instrumentation" loading="lazy">
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <h3>EI Instrumentation and Indistrial Automation Technical Services, INC.</h3>
+                                        <span class="timeline-date">Apr 2025 - Jan 2026</span>
+                                    </div>
+                                    <p class="timeline-role">IT Assistant Personnel</p>
+                                    <ul class="timeline-details">
+                                        <li>Acted as an IT Support Technician troubleshooting hardware and software issues for employees.</li>
+                                        <li>Documented technical issues and prepared reports for the IT supervisor.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-logo">
                                     <img src="/images/csu-logo.png" alt="CSU" loading="lazy">
                                 </div>
                                 <div class="timeline-content">

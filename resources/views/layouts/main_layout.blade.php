@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>John Lloyd Olipani</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,21 +45,6 @@
             </form>
         </div>
     </div>
-    <script>
-        const chatbotWidget = document.getElementById('chatbot-widget');
-        const chatbotHeader = document.getElementById('chatbot-header');
-        chatbotHeader.style.cursor = 'pointer';
-        chatbotHeader.addEventListener('click', () => {
-            chatbotWidget.classList.toggle('active');
-        });
-        // Collapse chatbot when clicking outside
-        window.addEventListener('mousedown', function(e) {
-            if (!chatbotWidget.contains(e.target)) {
-                chatbotWidget.classList.remove('active');
-            }
-        });
-    </script>
-    
     @yield('content')
 
     <div class="footer">
